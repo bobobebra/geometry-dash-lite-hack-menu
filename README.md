@@ -34,9 +34,7 @@ To remove everything, just refresh the page (**F5**).
 ## Notes
 
 - Works in Chromium-based browsers (Chrome, Edge, Brave) via DevTools.
-- The game build is downloaded from its usual host, so you need an internet connection as normal.
 - God Mode is tied to the current game build — if the site updates the game it may need re-patching.
-- Intended for authorised testing / personal offline fun. Don't use it to ruin leaderboards or other players' experience.
 
 ---
 
